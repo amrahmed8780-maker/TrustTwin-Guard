@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this archive."
+title: "TrustTwin-Guard: code, protocols and analysis scripts"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - family-names: Hammad
+    given-names: Ahmed
+    affiliation: "Isra University, Amman, Jordan"
+  - family-names: Hassanain
+    given-names: Amr A.
+    affiliation: "Sphinx University, Assiut, Egypt"
+# doi: 10.5281/zenodo.XXXXXXX   (add after Zenodo archiving)
+preferred-citation:
+  type: article
+  title: "TrustTwin-Guard: Label-Independent Cumulative Risk Bounds for Multi-Queue Resource Allocation in 5G Intrusion Response"
+  authors:
+    - family-names: Hammad
+      given-names: Ahmed
+    - family-names: Hassanain
+      given-names: Amr A.
+  journal: "IEEE Access"
+  year: 2027
+  notes: "Submitted"

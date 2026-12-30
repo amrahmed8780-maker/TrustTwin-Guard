@@ -1,0 +1,17 @@
+Model,SourceStation,HeldAttackRows,HeldAttackTP,recall_pct
+ContextHybrid,1,542,0,0.0
+ContextHybrid,2,613,0,0.0
+ContextHybridTargetCal,1,542,0,0.0
+ContextHybridTargetCal,2,613,0,0.0
+ContextTrees,1,542,0,0.0
+ContextTrees,2,613,0,0.0
+ContextTreesTargetCal,1,542,0,0.0
+ContextTreesTargetCal,2,613,439,71.61500815660685
+RelativeHybridSourceTargetCal,1,542,0,0.0
+RelativeHybridSourceTargetCal,2,613,1,0.1631321370309951
+RelativeHybridTargetCal,1,542,0,0.0
+RelativeHybridTargetCal,2,613,15,2.4469820554649266
+RelativeTreesSourceTargetCal,1,542,0,0.0
+RelativeTreesSourceTargetCal,2,613,0,0.0
+RelativeTreesTargetCal,1,542,0,0.0
+RelativeTreesTargetCal,2,613,597,97.38988580750407
